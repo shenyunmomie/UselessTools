@@ -5,16 +5,10 @@ export function HomePageBuilder() {
 
 @Component
 export struct HomePage {
-  pathStack: NavPathStack = new NavPathStack();
 
   build() {
-    NavDestination() {
+    Column() {
 
     }
-    .height('100%')
-    .width('100%')
-    .onReady((context: NavDestinationContext) => {
-      this.pathStack = context.pathStack;
-    })
   }
 }
